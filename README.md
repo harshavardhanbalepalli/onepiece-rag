@@ -12,9 +12,9 @@ answers with citations, tracing, and a LangGraph agent.
 | Day | Stage | Status |
 |---|---|---|
 | 1 | Ingestion: wiki → clean sections (JSON) | ✅ |
-| 2 | Chunking + embeddings + Chroma | ⏳ |
-| 3 | BM25 + RRF hybrid retrieval + retrieval eval | ⏳ |
-| 4 | Grounded answers + FastAPI `/ask` | ⏳ |
+| 2 | Chunking (hybrid, 2,926 chunks) + bge-small embeddings + Chroma | ✅ |
+| 3 | BM25 + RRF hybrid retrieval + retrieval eval | ✅ |
+| 4 | Grounded answers with citations (Groq `gpt-oss-120b`) + FastAPI `/ask` | ✅ |
 | 5 | Langfuse tracing + answer-quality eval | ⏳ |
 | 6 | LangGraph agent | ⏳ |
 
@@ -35,7 +35,23 @@ Requires Python 3.12 and [uv](https://docs.astral.sh/uv/).
 uv sync
 uv run python -m onepiece_rag.ingest.run                  # fetch + clean (~90 s first run)
 uv run python -m onepiece_rag.ingest.run --transform-only # re-clean from cache, no network
+uv run python -m onepiece_rag.index                       # chunk + embed + store in Chroma (~5 min)
+uv run python -m onepiece_rag.eval_retrieval              # hit@5 for BM25 vs vector vs hybrid
+cp .env.example .env                                      # then add your GROQ_API_KEY
+uv run fastapi dev src/onepiece_rag/api/app.py            # POST /ask at http://127.0.0.1:8000/docs
+uv run pytest                                             # unit tests
 ```
+
+## Results so far (20 eval questions)
+
+| Retrieval | hit@5 | MRR |
+|---|---|---|
+| BM25 | 14/20 | 0.55 |
+| Vector (bge-small) | 16/20 | 0.59 |
+| **Hybrid (RRF)** | **17/20** | **0.73** |
+
+hit@5 uses an automatic "right page + answer phrase" check, which over-counts: manual
+review puts hybrid closer to 13/20. Answer-quality grading comes on Day 5.
 
 Ingestion collects 63 pages (the 10 Straw Hats: main page plus History, Abilities and
 Powers, Personality and Relationships subpages; anime filler excluded) into
