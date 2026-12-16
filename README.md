@@ -65,6 +65,9 @@ Re-runs are idempotent.
 | [001](docs/decisions/001-where-services-run.md) | Where the course's services run (superseded) |
 | [002](docs/decisions/002-pivot-to-own-lightweight-build.md) | Pivot to my own lightweight build |
 | [003](docs/decisions/003-data-source-and-ingestion.md) | Data source and ingestion |
+| [004](docs/decisions/004-chunking-strategy.md) | Hybrid chunking: 1,800 chars, sentence overlap |
+| [005](docs/decisions/005-embedding-model-and-vector-store.md) | bge-small embeddings + Chroma |
+| [006](docs/decisions/006-hybrid-retrieval.md) | Hybrid retrieval (BM25 + vector, RRF) |
 
 ## Data and licence
 
