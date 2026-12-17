@@ -68,6 +68,8 @@ Re-runs are idempotent.
 | [004](docs/decisions/004-chunking-strategy.md) | Hybrid chunking: 1,800 chars, sentence overlap |
 | [005](docs/decisions/005-embedding-model-and-vector-store.md) | bge-small embeddings + Chroma |
 | [006](docs/decisions/006-hybrid-retrieval.md) | Hybrid retrieval (BM25 + vector, RRF) |
+| [007](docs/decisions/007-llm-and-prompt-strictness.md) | LLM (gpt-oss-120b on Groq) + strict-but-partial prompt |
+| [008](docs/decisions/008-answer-grading-and-tracing.md) | Human + calibrated LLM-judge grading, Langfuse tracing |
 
 ## Data and licence
 
