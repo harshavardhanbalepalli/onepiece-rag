@@ -9,6 +9,7 @@ dependencies = [
     "fastapi[standard]>=0.168.1",
     "fastembed>=0.9.1",
     "groq>=1.7.0",
+    "langfuse>=5.3.0",
     "mwparserfromhell>=0.7.2",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",

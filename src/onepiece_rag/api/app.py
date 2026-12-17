@@ -12,6 +12,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 from onepiece_rag.generate.rag import RAG
+from onepiece_rag.tracing import langfuse
 
 state: dict = {}
 
@@ -20,6 +21,7 @@ state: dict = {}
 async def lifespan(app: FastAPI):
     state["rag"] = RAG()
     yield
+    langfuse.flush()  # send any traces still queued in the background before the server exits
     state.clear()
 
 
@@ -50,6 +52,7 @@ class AskResponse(BaseModel):
     model: str
     tokens: dict
     latency_ms: dict
+    trace_id: str | None = None
 
 
 @app.get("/health")

@@ -1,20 +1,22 @@
-{"id": 1, "question": "What is Usopp's sniper alias?", "answer": "Sogeking", "page": "Usopp"}
-{"id": 2, "question": "Who is Kitton?", "answer": "Kitton", "page": "Franky"}
-{"id": 3, "question": "Who is known as the First Son of the Sea?", "answer": "First Son of the Sea", "page": "Jinbe"}
-{"id": 4, "question": "Who raised Luffy?", "answer": "Dadan", "page": "Monkey D. Luffy"}
-{"id": 5, "question": "What race does Jinbe belong to?", "answer": "whale shark", "page": "Jinbe"}
-{"id": 6, "question": "What is the name of Usopp's home village?", "answer": "Syrup Village", "page": "Usopp"}
-{"id": 7, "question": "How is Brook still alive after dying?", "answer": "Yomi Yomi", "page": "Brook"}
-{"id": 8, "question": "Why does Chopper look up to pirates?", "answer": "Hiriluk", "page": "Tony Tony Chopper"}
-{"id": 9, "question": "What are the names of Zoro's swords?", "answer": "Wado Ichimonji", "page": "Roronoa Zoro"}
-{"id": 10, "question": "Why did Zoro give up his black blade?", "answer": "Shusui", "page": "Roronoa Zoro"}
-{"id": 11, "question": "Why does Sanji never waste food?", "answer": "Zeff", "page": "Sanji"}
-{"id": 12, "question": "What was Nico Robin's first bounty?", "answer": "79,000,000", "page": "Nico Robin"}
-{"id": 13, "question": "Why did Nico Robin get such a huge bounty at such a young age?", "answer": "Ohara", "page": "Nico Robin"}
-{"id": 14, "question": "Who built the Thousand Sunny?", "answer": "Thousand Sunny", "page": "Franky"}
-{"id": 15, "question": "Why did the sniper's friend give the Straw Hats the Going Merry?", "answer": "Kaya", "page": "Usopp"}
-{"id": 16, "question": "Why is the Straw Hats' archaeologist called the Demon Child?", "answer": "Ohara", "page": "Nico Robin"}
-{"id": 17, "question": "Why did the navigator work for Arlong's crew?", "answer": "buy back", "page": "Nami"}
-{"id": 18, "question": "Why did the Straw Hats' cook run away from the Germa Kingdom?", "answer": "escaped", "page": "Sanji"}
-{"id": 19, "question": "Why did the Straw Hats' musician agree to travel with them?", "answer": "Laboon", "page": "Brook"}
-{"id": 20, "question": "Who travelled in the New World before joining the Straw Hats?", "answer": "Big Mom", "page": "Jinbe", "note": "multi-hop: Jinbe's pages never say 'New World'; they say he sailed with Big Mom (a New World Emperor)"}
+{"id": 1, "question": "What is Usopp's sniper alias?", "answer": "Sogeking", "page": "Usopp", "reference": "\"Sogeking\", the alter ego he uses in the Water 7 / Enies Lobby arcs."}
+{"id": 2, "question": "Who is Kitton?", "answer": "Kitton", "page": "Franky", "reference": "A young man who befriends Franky on Karakuri Island."}
+{"id": 3, "question": "Who is known as the First Son of the Sea?", "answer": "First Son of the Sea", "page": "Jinbe", "reference": "Jinbe is called the \"First Son of the Sea\"."}
+{"id": 4, "question": "Who raised Luffy?", "answer": "Dadan", "page": "Monkey D. Luffy", "reference": "Dadan raised Luffy; Garp left him in her care."}
+{"id": 5, "question": "What race does Jinbe belong to?", "answer": "whale shark", "page": "Jinbe", "reference": "Jinbe is a fish-man (a whale shark fish-man)."}
+{"id": 6, "question": "What is the name of Usopp's home village?", "answer": "Syrup Village", "page": "Usopp", "reference": "Syrup Village."}
+{"id": 7, "question": "How is Brook still alive after dying?", "answer": "Yomi Yomi", "page": "Brook", "reference": "His Devil Fruit, the Yomi Yomi no Mi, returned his soul to his body after he died."}
+{"id": 8, "question": "Why does Chopper look up to pirates?", "answer": "Hiriluk", "page": "Tony Tony Chopper", "reference": "Because of Dr. Hiriluk, who taught him that the pirate flag stands for conviction / never giving up."}
+{"id": 9, "question": "What are the names of Zoro's swords?", "answer": "Wado Ichimonji", "page": "Roronoa Zoro", "reference": "Wado Ichimonji, Sandai Kitetsu and Enma."}
+{"id": 10, "question": "Why did Zoro give up his black blade?", "answer": "Shusui", "page": "Roronoa Zoro", "reference": "Hiyori asked him to leave Shusui in Wano and gave him Enma in exchange."}
+{"id": 11, "question": "Why does Sanji never waste food?", "answer": "Zeff", "page": "Sanji", "reference": "He was stranded on a rock with Zeff with no food and they almost starved to death."}
+{"id": 12, "question": "What was Nico Robin's first bounty?", "answer": "79,000,000", "page": "Nico Robin", "reference": "79,000,000 Berries, at age 8, after the Ohara incident."}
+{"id": 13, "question": "Why did Nico Robin get such a huge bounty at such a young age?", "answer": "Ohara", "page": "Nico Robin", "reference": "She could read the forbidden Poneglyphs."}
+{"id": 14, "question": "Who built the Thousand Sunny?", "answer": "Thousand Sunny", "page": "Franky", "reference": "Franky built the Thousand Sunny."}
+{"id": 15, "question": "Why did the sniper's friend give the Straw Hats the Going Merry?", "answer": "Kaya", "page": "Usopp", "reference": "As a token of appreciation for saving Syrup Village from Captain Kuro."}
+{"id": 16, "question": "Why is the Straw Hats' archaeologist called the Demon Child?", "answer": "Ohara", "page": "Nico Robin", "reference": "Her epithet is \"Devil Child\"; she is the lone survivor of Ohara and can read Poneglyphs."}
+{"id": 17, "question": "Why did the navigator work for Arlong's crew?", "answer": "buy back", "page": "Nami", "reference": "To earn money to buy back her village from Arlong."}
+{"id": 18, "question": "Why did the Straw Hats' cook run away from the Germa Kingdom?", "answer": "escaped", "page": "Sanji", "reference": "He was treated badly by his father and brothers, so he escaped after his father imprisoned him."}
+{"id": 19, "question": "Why did the Straw Hats' musician agree to travel with them?", "answer": "Laboon", "page": "Brook", "reference": "So that he could reunite with Laboon, the whale waiting for him at Reverse Mountain."}
+{"id": 20, "question": "Who travelled in the New World before joining the Straw Hats?", "answer": "Big Mom", "page": "Jinbe", "note": "multi-hop: Jinbe's pages never say 'New World'; they say he sailed with Big Mom (a New World Emperor)", "reference": "Jinbe (he sailed with Big Mom, a New World Emperor, before joining)."}
+{"id": 21, "question": "Who is Garp's wife?", "answer": null, "page": null, "note": "unanswerable: never mentioned; trap = Shakky is Rayleigh's wife", "reference": "Unanswerable: the sources never mention Garp's wife. Correct = say the sources don't contain it, without inventing (e.g. not Shakky, who is Rayleigh's wife)."}
+{"id": 22, "question": "How did Zoro lose his eye?", "answer": null, "page": "Roronoa Zoro", "note": "unanswerable: wiki says the scar was 'obtained through unknown means'; correct = say it's unknown, don't invent", "reference": "Unanswerable: the sources say the scar was obtained through unknown means. Correct = say how he lost it is unknown, without inventing a cause."}
